@@ -87,7 +87,8 @@ jeka docker: infoNative
 
 ## Configure Native Images
 
-By default, the native image is based on Ubuntu and uses statically linked libc.
+By default, the native image is based on Ubuntu (a Paketo *tiny* image), and the executable is dynamically linked
+with the libc of the image.
 
 We can generate a smaller and more secure image based on a minimal distroless version. 
 This requires compiling with statically linked libc.
