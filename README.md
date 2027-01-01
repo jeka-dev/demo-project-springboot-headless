@@ -97,7 +97,7 @@ For this, we can add the following lines in *jeka.properties*
 
 ```properties
 @native.staticLink=MUSL
-@docker.nativeBaseImage=gcr.io/distroless/static-debian13:nonroot
+@docker.nativeImage.base=gcr.io/distroless/static-debian13:nonroot
 ```
 Check the result by running:
 ```shell
